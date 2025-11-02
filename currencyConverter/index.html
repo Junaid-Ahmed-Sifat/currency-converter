@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter APP</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    <div class="container">
+
+        <h1>Currency Converter</h1>
+
+        <form action="" id="converter-form">
+
+            <div class="form-group">
+                <label for="Amount">Amount</label>
+                <input type="number" id="amount" placeholder="Enter Amount">
+            </div>
+
+            <div class="form-group">
+                <label for="From-currency">From</label>
+                <select id="from-currency">
+                    <!-- api options later -->
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="To-currency">To</label>
+                <select id="to-currency">
+                    <!-- api options later -->
+                </select>
+            </div>
+
+            <button type="submit" id="convert-btn"><span id="btn-text">Convert</span></button>
+            <div class="result" id="result">
+                <!-- converted result later -->
+            </div>
+        </form>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
